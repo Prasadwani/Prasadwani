@@ -8,9 +8,7 @@
 
 ## 🌱 What I'm building
 
-- **[ORGrove](https://github.com/ORGrove/orgrove)**: an AI engineering team that works in your GitHub. A PM, developer, QA, security and DevOps agent plan tickets, write the code and open pull requests, under spending caps you set. **A person merges every change.** Open source (Apache-2.0).
 - **[MeetPulse](https://github.com/Prasadwani/meetpulse)**: a native macOS menu bar meeting reminder.
-- **OpsVision AI Systems**: AI governance and cloud-security products for small teams.
 
 ## 🛠️ What I work with
 
