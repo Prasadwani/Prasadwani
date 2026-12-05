@@ -1,11 +1,6 @@
 <h1 align="center">Hi, I'm Prasad Wani 👋</h1>
 <p align="center">Founder · DevOps & cloud security engineer · Mumbai, India</p>
 
-<p align="center">
-  <a href="https://orgrove.com"><img src="https://img.shields.io/badge/ORGrove-orgrove.com-2e7d32?style=for-the-badge" alt="ORGrove"></a>
-  <a href="https://github.com/ORGrove"><img src="https://img.shields.io/badge/GitHub-ORGrove-181717?style=for-the-badge&logo=github" alt="ORGrove on GitHub"></a>
-</p>
-
 ## 🌱 What I'm building
 
 - **[MeetPulse](https://github.com/Prasadwani/meetpulse)**: a native macOS menu bar meeting reminder.
