@@ -20,5 +20,3 @@
 ## 📫 Find me
 
 [![GitHub followers](https://img.shields.io/github/followers/Prasadwani?style=flat-square&logo=github)](https://github.com/Prasadwani)
-
-<sub>Questions about ORGrove: [GitHub Discussions](https://github.com/ORGrove/orgrove/discussions)</sub>
